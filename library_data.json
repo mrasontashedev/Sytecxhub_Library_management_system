@@ -1,0 +1,44 @@
+{
+    "9c9b0928": {
+        "book_id": "9c9b0928",
+        "title": "Clean Code",
+        "author": "Robert C.Martin",
+        "category": "Programming",
+        "is_issued": false
+    },
+    "51297575": {
+        "book_id": "51297575",
+        "title": "You Don't know JS",
+        "author": "Kyle Simpson",
+        "category": "Programming",
+        "is_issued": false
+    },
+    "5b40d02e": {
+        "book_id": "5b40d02e",
+        "title": "Deep Work",
+        "author": "Cal Newport",
+        "category": "Programming",
+        "is_issued": false
+    },
+    "def2a9b1": {
+        "book_id": "def2a9b1",
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "category": "Fiction",
+        "is_issued": false
+    },
+    "60acc860": {
+        "book_id": "60acc860",
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "category": "Fiction",
+        "is_issued": false
+    },
+    "b0571280": {
+        "book_id": "b0571280",
+        "title": "Man's Search for Meaning",
+        "author": "Viktor E. Frankl",
+        "category": "Psychology",
+        "is_issued": false
+    }
+}
